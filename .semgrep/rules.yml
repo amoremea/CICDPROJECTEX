@@ -1,0 +1,11 @@
+﻿rules:
+  - id: javascript-dangerous-eval
+    languages:
+      - javascript
+    message: "Обнаружен небезопасный вызов eval(). Возможное выполнение внедренного кода (CWE-95)."
+    severity: ERROR
+    metadata:
+      category: security
+      cwe: "CWE-95"
+      confidence: HIGH
+    pattern: eval(...)
