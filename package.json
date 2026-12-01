@@ -1,0 +1,28 @@
+{
+  "name": "GMessanger",
+  "version": "1.0.0",
+  "description": "Fullstack Messenger",
+  "main": "server/server.js",
+  "scripts": {
+    "lint": "eslint \"client-web/**/*.{js,jsx}\" \"client-desktop/**/*.{js,jsx,mjs,cjs}\" \"server/**/*.{js,mjs,cjs}\"",
+    "lint:fix": "eslint \"client-web/**/*.{js,jsx}\" \"client-desktop/**/*.{js,jsx,mjs,cjs}\" \"server/**/*.{js,mjs,cjs}\" --fix",
+    "install-client": "cd client-web && npm install",
+    "install-server": "cd server && npm install",
+    "build-client": "cd client-web && npm run build",
+    "render-build": "npm run install-client && npm run build-client && npm run install-server",
+    "start": "cd server && node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "retire": "^6.1.2",
+    "snyk": "^1.1309.0"
+  }
+}
